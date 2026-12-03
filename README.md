@@ -6,9 +6,9 @@ When **Browse apps** in the ChatGPT workspace agent builder stops at 100 entries
 
 ## Install
 
-1. Download the ZIP and extract it to a folder you’ll keep.
+1. Download and extract the ZIP. All the files are inside one folder named `agent-app-finder`. Keep that folder where you want the extension to live.
 2. Open `chrome://extensions` in Chrome or `edge://extensions` in Edge.
-3. Turn on **Developer mode**, choose **Load unpacked**, and select the extracted folder containing `manifest.json`.
+3. Turn on **Developer mode**, choose **Load unpacked**, and select the `agent-app-finder` folder that contains `manifest.json`.
 4. Save any edits in the ChatGPT agent builder, reload that tab, and open **Browse apps**. To see how many entries loaded, open **Agent App Finder** from the browser’s Extensions menu.
 
 ## Find an app by ID

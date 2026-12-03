@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Agent App Finder",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Loads additional app directory pages in the ChatGPT workspace agent builder and locates known app IDs.",
   "minimum_chrome_version": "111",
   "permissions": ["activeTab"],
