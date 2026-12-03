@@ -1,0 +1,68 @@
+:root {
+  color-scheme: light dark;
+  font: 14px/1.45 "Inter", system-ui, sans-serif;
+  --paper: #fcfbf7;
+  --ink: #202a28;
+  --muted: #4c5a56;
+  --line: #d1d9d4;
+  --accent: #155441;
+  --on-accent: #fff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #1c2422;
+    --ink: #f4f4ec;
+    --muted: #c1cdc6;
+    --line: #475650;
+    --accent: #a5e8c5;
+    --on-accent: #103c2e;
+  }
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; width: 330px; background: var(--paper); color: var(--ink); }
+main { padding: 20px; }
+h1 { margin: 0 0 16px; font-size: 20px; line-height: 1.2; letter-spacing: -.025em; }
+h2 { margin: 0; color: var(--accent); font-size: 15px; line-height: 1.35; }
+p { margin: 6px 0 0; color: var(--muted); overflow-wrap: anywhere; }
+p:empty { display: none; }
+section { border-block: 1px solid var(--line); padding: 14px 0; }
+dl { display: flex; gap: 26px; margin: 14px 0 0; }
+dt { font-size: 12px; color: var(--muted); }
+dd { margin: 0; font-size: 23px; font-weight: 650; font-variant-numeric: tabular-nums; }
+#next-step { margin-top: 12px; }
+.actions { display: flex; gap: 8px; flex-wrap: wrap; }
+button {
+  margin-top: 14px;
+  padding: 7px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 550;
+  cursor: pointer;
+}
+#reload { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+button:disabled { cursor: default; opacity: .55; }
+form { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
+form label { font-weight: 650; }
+.lookup-fields { display: flex; gap: 6px; margin-top: 10px; }
+.lookup-fields input {
+  flex: 1;
+  min-width: 0;
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+.lookup-fields input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.lookup-fields button { margin: 0; background: var(--accent); color: var(--on-accent); }
+#lookup-result { color: var(--ink); }
+#reload-hint { margin-top: 14px; font-size: 12px; }
+#reload-hint:not([hidden]) + .actions button { margin-top: 6px; }

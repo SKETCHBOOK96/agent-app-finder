@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Agent App Finder",
+  "version": "1.0.2",
+  "description": "Loads additional app directory pages in the ChatGPT workspace agent builder and locates known app IDs.",
+  "minimum_chrome_version": "111",
+  "permissions": ["activeTab"],
+  "action": {
+    "default_title": "Agent App Finder",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://chatgpt.com/agents/studio", "https://chatgpt.com/agents/studio/*"],
+      "js": ["pin.js", "catalog.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://chatgpt.com/agents/studio", "https://chatgpt.com/agents/studio/*"],
+      "js": ["bridge.js"],
+      "run_at": "document_start",
+      "world": "ISOLATED"
+    }
+  ]
+}

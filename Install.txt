@@ -1,0 +1,27 @@
+Agent App Finder
+
+Chrome installation
+
+1. Extract the ZIP into a folder you will keep.
+2. Open chrome://extensions and turn on Developer mode.
+3. Choose Load unpacked. Select the folder containing manifest.json.
+4. Save any work in your ChatGPT agent editor and reload that tab.
+5. Open Browse apps. Open Agent App Finder from Chrome's Extensions menu to check its counts.
+
+Edge uses the same files. Its extension manager is at edge://extensions.
+On this computer you can also load the existing extension subfolder directly.
+
+Finding a particular app
+
+Open Agent App Finder on the agent editor tab. Enter the exact app ID and choose
+Queue ID. Save any edits and choose Reload builder. Open Browse apps again, then
+reopen the extension to read the lookup result. Choose Add inside the builder
+when you want to attach an available app.
+
+The queued ID is saved for that editor in the current tab. The extension makes
+catalog reads on chatgpt.com using the workspace already selected in the tab.
+It does not attach apps, change permissions, or publish agents.
+
+Because the builder is a web application, its catalog and pagination formats can
+change. The popup reports what the current workspace returned. Directory counts
+and the number of apps offered to an individual agent can differ.

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agent App Finder</title>
+  <link rel="stylesheet" href="popup.css">
+  <script defer src="popup.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Agent App Finder</h1>
+    <section aria-live="polite" aria-atomic="true">
+      <h2 id="state">Checking the builder…</h2>
+      <p id="detail"></p>
+      <dl id="counts" hidden>
+        <div id="first-count">
+          <dt>First directory page</dt>
+          <dd></dd>
+        </div>
+        <div id="total-count">
+          <dt>Directory entries loaded</dt>
+          <dd></dd>
+        </div>
+      </dl>
+    </section>
+    <p id="next-step" hidden></p>
+    <form id="lookup" hidden>
+      <label for="app-id">Look up an app by ID</label>
+      <p id="lookup-hint">Enter a known app ID to include in the next lookup.</p>
+      <div class="lookup-fields">
+        <input id="app-id" type="text" required autocomplete="off" spellcheck="false" autocapitalize="none" aria-describedby="lookup-hint" placeholder="App ID">
+        <button type="submit" id="queue-id">Queue ID</button>
+      </div>
+      <p id="lookup-result" role="status" aria-live="polite"></p>
+    </form>
+    <p id="reload-hint" hidden>Save any edits before reloading the builder.</p>
+    <div class="actions">
+      <button type="button" id="refresh" hidden>Check again</button>
+      <button type="button" id="reload" hidden>Reload builder</button>
+    </div>
+  </main>
+</body>
+</html>
